@@ -1,0 +1,22 @@
+# Example only. Replace the placeholders with your own TEST resources.
+name = "fulvery-lite"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-14"
+
+[vars]
+STRIPE_MODE = "test"
+STRIPE_PRICE_ID = "REPLACE_WITH_ONE_TIME_PRICE_ID"
+FILE_KEY = "download.zip"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fulvery-lite-test"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "replace-with-your-private-test-bucket"
+
+# Request URLs are bearer credentials; do not retain them in invocation logs.
+[observability]
+enabled = false
