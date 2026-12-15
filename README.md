@@ -37,6 +37,14 @@ Lite does not create Checkout Sessions, send email, fulfill subscriptions, handl
 
 The Worker verifies the raw Stripe signature and timestamp before processing an event, checks the purchased line items against your Price, and never grants access on the redirect alone. D1 stores hashed references, counters, expiry and refund state, not email addresses or raw bearer links. Delivery counts download starts, not completed transfers. Replacing the R2 object changes what existing valid links serve; use a dedicated Worker/database/bucket per independently sold file. Use separate credentials and resources for test and live. See [security and reporting](SECURITY.md) before enabling real sales.
 
+## Guides
+
+- [Stripe Managed Payments doesn't deliver files or license keys — how to add delivery yourself](https://walnushlabs.com/guides/stripe-managed-payments-delivery/)
+- [Migrating Lemon Squeezy license keys before March 31, 2027 — a checklist](https://walnushlabs.com/guides/lemon-squeezy-license-key-migration/)
+- [Your license check returns 403 from a Cloudflare-hosted API? Browser Integrity Check and User-Agent](https://walnushlabs.com/guides/cloudflare-403-browser-integrity-check-user-agent/)
+
+Need license keys, a Lemon Squeezy–shaped license API, multiple items or a migration rehearsal? The full [Fulvery kit](https://walnushlabs.com/fulvery/) is US$29 one-time.
+
 Developed with AI assistance.
 
 [MIT License](LICENSE) · [Full kit and documentation](https://walnushlabs.com/fulvery/)
